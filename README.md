@@ -13,7 +13,7 @@
 
   <!-- Description -->
 ```diff
-🛠️ +5 years of professional experience.
+🛠️ 🎓 Software Development student at ITSC (Dominican Republic)
 +  ✔️ Responsible worker.
 #  👨‍💻 Information Technology Engineer (ITI).
 -  🚀 Optimizing web pages.
